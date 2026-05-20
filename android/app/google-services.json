@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "281694062759",
+    "project_id": "lumina-app-ec245",
+    "storage_bucket": "lumina-app-ec245.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:281694062759:android:712fb02538e10bb675f382",
+        "android_client_info": {
+          "package_name": "com.lumina.lumina"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbBgMDDLS3mfVclgczrFrYK24wu0Zce3U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
